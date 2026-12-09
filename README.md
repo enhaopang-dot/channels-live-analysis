@@ -4,6 +4,13 @@
 
 **关键词**：视频号直播 · 直播复盘 · 视频号助手 · 数据大屏 · 讲解时间轴 · 憋单 · GPM · 直播数据分析 · 话术节奏 · 直播录屏下载 · m3u8 · 电商直播 · live commerce analytics · live stream review
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：复盘流程；录屏与数据均来自本人有权访问的账号。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
